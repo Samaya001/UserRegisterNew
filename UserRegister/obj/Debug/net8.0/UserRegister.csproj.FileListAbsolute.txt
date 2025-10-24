@@ -1,0 +1,14 @@
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\bin\Debug\net8.0\UserRegister.exe
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\bin\Debug\net8.0\UserRegister.deps.json
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\bin\Debug\net8.0\UserRegister.runtimeconfig.json
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\bin\Debug\net8.0\UserRegister.dll
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\bin\Debug\net8.0\UserRegister.pdb
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.AssemblyInfoInputs.cache
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.AssemblyInfo.cs
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.csproj.CoreCompileInputs.cache
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.dll
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\refint\UserRegister.dll
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.pdb
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\UserRegister.genruntimeconfig.cache
+C:\Users\Səmayə\source\repos\UserRegister\UserRegister\obj\Debug\net8.0\ref\UserRegister.dll
